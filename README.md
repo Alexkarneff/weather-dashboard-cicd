@@ -3,17 +3,17 @@
 > Ce README est mis à jour automatiquement
 > par GitHub Actions toutes les 6 heures !
 
-## Meteo actuelle - 29/11/2026 à 04:39 UTC
+## Meteo actuelle - 29/11/2026 à 14:45 UTC
 
 | Ville | Météo | Temp | Ressenti | Humidité | Vent | 🌅 Lever | 🌇 Coucher |
 |-------|-------|------|----------|----------|------|----------|------------|
-| 💧 Paris | Légère pluie | 3.5°C | 0.2°C | 83% | 13.0 km/h | 08:19 | 16:58 |
-| ☁️ London | Nuageux | 9.7°C | 8.8°C | 93% | 7.4 km/h | 07:40 | 15:56 |
-| 🌞 New York | Ciel dégagé | 8.2°C | 5.8°C | 63% | 14.5 km/h | 06:57 | 16:30 |
-| ☁️ Tokyo | Peu nuageux | 13.9°C | 12.2°C | 35% | 31.5 km/h | 06:30 | 16:28 |
-| ☁️ Sydney | Peu nuageux | 25.2°C | 25.4°C | 65% | 24.1 km/h | 05:38 | 19:48 |
-| ☁️ Besançon | Couvert | -1.3°C | -3.1°C | 89% | 5.2 km/h | 07:58 | 16:48 |
-| ☁️ Versailles | Couvert | 2.8°C | -0.2°C | 86% | 11.1 km/h | 08:20 | 16:59 |
-| ☁️ Metz | Couvert | -1.4°C | -6.8°C | 93% | 18.5 km/h | 08:05 | 16:41 |
-| ☁️ Madrid | Couvert | 6.4°C | 5.5°C | 93% | 5.5 km/h | 08:16 | 17:49 |
-| 🌞 Buenos Aires | Ciel dégagé | 21.4°C | 21.5°C | 73% | 17.0 km/h | 05:34 | 19:49 |
+| ☁️ Paris | Nuageux | 8.6°C | 6.5°C | 93% | 13.0 km/h | 08:19 | 16:58 |
+| 🌞 London | Ciel dégagé | 11.3°C | 10.5°C | 76% | 13.0 km/h | 07:40 | 15:56 |
+| 🌞 New York | Ciel dégagé | 9.6°C | 7.4°C | 61% | 14.8 km/h | 06:58 | 16:30 |
+| ☁️ Tokyo | Peu nuageux | 8.7°C | 5.5°C | 44% | 22.2 km/h | 06:30 | 16:28 |
+| 🌞 Sydney | Ciel dégagé | 18.3°C | 18.1°C | 73% | 13.0 km/h | 05:37 | 19:49 |
+| 💧 Besançon | Légère pluie | 4.0°C | 2.2°C | 80% | 7.5 km/h | 07:58 | 16:48 |
+| ☁️ Versailles | Couvert | 8.6°C | 6.2°C | 95% | 14.8 km/h | 08:20 | 16:59 |
+| 💧 Metz | Légère pluie | 2.5°C | -0.1°C | 80% | 9.3 km/h | 08:05 | 16:41 |
+| 🌞 Madrid | Ciel dégagé | 11.6°C | 10.7°C | 71% | 3.7 km/h | 08:16 | 17:49 |
+| 🌞 Buenos Aires | Ciel dégagé | 30.1°C | 29.7°C | 39% | 10.8 km/h | 05:34 | 19:49 |

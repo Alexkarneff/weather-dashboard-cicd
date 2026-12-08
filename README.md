@@ -3,17 +3,17 @@
 > Ce README est mis à jour automatiquement
 > par GitHub Actions toutes les 6 heures !
 
-## Meteo actuelle - 08/12/2026 à 05:54 UTC
+## Meteo actuelle - 08/12/2026 à 17:27 UTC
 
 | Ville | Météo | Temp | Ressenti | Humidité | Vent | 🌅 Lever | 🌇 Coucher |
 |-------|-------|------|----------|----------|------|----------|------------|
-| 🌁 Paris | Brume | -0.1°C | -2.7°C | 97% | 7.4 km/h | 08:30 | 16:54 |
-| ☁️ London | Couvert | 6.5°C | 5.0°C | 85% | 7.4 km/h | 07:52 | 15:52 |
-| 🌞 New York | Ciel dégagé | 6.5°C | 2.0°C | 49% | 29.6 km/h | 07:07 | 16:28 |
-| ☁️ Tokyo | Peu nuageux | 21°C | 20.9°C | 65% | 22.2 km/h | 06:38 | 16:27 |
-| ☁️ Sydney | Partiellement nuageux | 23.3°C | 23°C | 50% | 35.2 km/h | 05:37 | 19:56 |
-| ☁️ Besançon | Couvert | -2.3°C | -2.3°C | 94% | 0.6 km/h | 08:09 | 16:45 |
-| 🌁 Versailles | Brume | -0.9°C | -3.5°C | 98% | 7.4 km/h | 08:31 | 16:55 |
-| 🌁 Metz | Brume | -2.4°C | -5.9°C | 93% | 9.3 km/h | 08:16 | 16:37 |
-| 🌞 Madrid | Ciel dégagé | 3.7°C | 0.9°C | 85% | 11.0 km/h | 08:25 | 17:48 |
-| 🌞 Buenos Aires | Ciel dégagé | 21.4°C | 21.1°C | 59% | 27.8 km/h | 05:33 | 19:57 |
+| ☁️ Paris | Couvert | 2.4°C | -0.7°C | 91% | 11.1 km/h | 08:30 | 16:54 |
+| ☁️ London | Couvert | 8.8°C | 7.0°C | 87% | 11.1 km/h | 07:52 | 15:52 |
+| 🌞 New York | Ciel dégagé | 8.8°C | 5.9°C | 46% | 20.4 km/h | 07:07 | 16:28 |
+| 💧 Tokyo | Légère pluie | 12.6°C | 12.2°C | 87% | 16.7 km/h | 06:39 | 16:27 |
+| ☁️ Sydney | Couvert | 15.5°C | 14.9°C | 68% | 9.3 km/h | 05:37 | 19:57 |
+| ☁️ Besançon | Couvert | 1.8°C | 1.8°C | 86% | 1.8 km/h | 08:09 | 16:45 |
+| ☁️ Versailles | Couvert | 1.8°C | -0.4°C | 93% | 7.4 km/h | 08:31 | 16:55 |
+| 🌁 Metz | Brume | -0.5°C | -4.6°C | 93% | 13.0 km/h | 08:16 | 16:37 |
+| 🌞 Madrid | Ciel dégagé | 10.6°C | 9.3°C | 58% | 7.4 km/h | 08:25 | 17:48 |
+| ☁️ Buenos Aires | Couvert | 25.7°C | 25.7°C | 50% | 3.3 km/h | 05:33 | 19:57 |
